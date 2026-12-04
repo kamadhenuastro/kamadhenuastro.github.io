@@ -29,6 +29,9 @@ section{padding:44px 0}
     color: white;
     font-weight: 500;
 }
+.about{display:flex;gap:28px;align-items:center;justify-content:center;flex-wrap:wrap}
+.about img{width:260px;height:260px;max-width:100%;object-fit:cover;border-radius:50%;border:3px solid var(--gold)}
+.about .txt{flex:1;min-width:240px;max-width:520px}
 h2{font-size:1.8rem;color:var(--gold);margin-bottom:22px;text-align:center}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
@@ -68,6 +71,12 @@ footer a{color:var(--muted)}
 </a>
   </div>
 
+  <section id="about"><h2>Meet the astrologer</h2>
+    <div class="about"><img id="photo" alt="Astrologer photo"></div>
+  </section>
+
+
+  
   <section id="services"><h2>சேவைகள்</h2><div class="grid" id="svc"></div></section>
 
   <section id="boo" class="booking-section"><h2>முன்பதிவு</h2></section>
